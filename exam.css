@@ -1,0 +1,69 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  font-family: "Lexend Deca", sans-serif;
+}
+
+#headbar{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+nav h1 {
+  color: white;
+  margin-left: 100px;
+}
+
+.content{
+  text-decoration: none;
+  list-style: none;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-right: 100px;
+}
+
+ul a {
+  text-decoration: none;
+  color: white;
+}
+
+#Mcontent{
+  margin-top: 100px;
+  
+}
+
+div h1 {
+  display: flex;
+  justify-content: center;
+  color: white;
+  font-size: 50px;
+}
+
+div h3{
+  display: flex;
+  justify-content: center;
+  color: white;
+  font-weight: 400;
+  
+}
+
+div a{
+  margin-top: 100px;
+  background-color: orangered;
+  color: white;
+  text-decoration: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+}
+
+#button{
+  display: flex;
+  justify-content: center; 
+}
+
+
